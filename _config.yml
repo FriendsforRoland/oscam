@@ -4,5 +4,5 @@ plugins:
 title: Oscams build by ....
 description: Oscams build by ....
 show_downloads: true 
-oscam-version: 12015
-oscam-version-old: 12014
+oscam-version: 12017
+oscam-version-old: 12015
